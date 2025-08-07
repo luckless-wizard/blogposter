@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://example.mocksite.com/</id>
+  <title>example.mocksite.com</title>
+  <updated>2025-07-31T10:15:00+00:00</updated>
+  <author>
+    <name>mockuser</name>
+    <uri>https://example.mocksite.com/</uri>
+  </author>
+  <link rel="alternate" href="https://example.mocksite.com/"/>
+  <link rel="self" href="https://example.mocksite.com/index.atom" type="application/atom+xml"/>
+  
+  <entry>
+    <id>https://example.mocksite.com/NEWCONTENT1.org</id>
+    <title>First Post</title>
+    <link href="https://example.mocksite.com/posts/NEWCONTENT1.html"/>
+    <published>2025-07-30T08:00:00-05:00</published>
+    <updated>2025-07-30T08:00:00-05:00</updated>
+    <content type="html"><![CDATA[This is the content for the first post. More details to follow soon!]]></content>
+  </entry>
+
+<entry>
+    <id>https://example.mocksite.com/NEWCONTENT1.org</id>
+    <title>First Post</title>
+    <link href="https://example.mocksite.com/posts/NEWCONTENT1.html"/>
+    <published>2025-07-30T07:00:00-05:00</published>
+    <updated>2025-07-30T08:00:00-05:00</updated>
+    <content type="html"><![CDATA[This is the content for the first post. More details to follow soon!]]></content>
+  </entry>
+  
+  <entry>
+    <id>https://example.mocksite.com/NEWCONTENT2.org</id>
+    <title>Another Update</title>
+    <link href="https://example.mocksite.com/posts/NEWCONTENT2.html"/>
+    <published>2025-07-30T09:00:00-05:00</published>
+    <updated>2025-07-30T09:00:00-05:00</updated>
+    <content type="html"><![CDATA[Here is some more content! Stay tuned for the next update.]]></content>
+  </entry>
+
+  <entry>
+    <id>https://example.mocksite.com/NEWCONTENT3.org</id>
+    <title>Latest Post</title>
+    <link href="https://example.mocksite.com/posts/NEWCONTENT3.html"/>
+    <published>2025-07-31T10:00:00-05:00</published>
+    <updated>2025-07-31T10:00:00-05:00</updated>
+    <content type="html"><![CDATA[This is the latest post on the website. Keep checking for new content!]]></content>
+  </entry>
+</feed>
